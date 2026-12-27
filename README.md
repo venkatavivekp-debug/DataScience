@@ -42,6 +42,8 @@ On the random Auto MPG validation split, Adam at 0.01 averaged 3.368 MPG RMSE an
 
 ## Run on CPU
 
+[![Model checks](https://github.com/venkatavivekp-debug/regression-neural-network-analysis/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/venkatavivekp-debug/regression-neural-network-analysis/actions/workflows/tests.yml)
+
 Use Python 3.13 from the repository root. The first run downloads and verifies the relevant [UCI datasets](data/README.md).
 
 ```bash
