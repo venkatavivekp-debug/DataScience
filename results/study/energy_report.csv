@@ -1,0 +1,3 @@
+target,r2,rmse,source
+heating,0.96372,1.94472,Regression report p. 22
+cooling,0.95510,2.03965,Regression report p. 22
