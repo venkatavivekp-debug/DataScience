@@ -1,0 +1,6 @@
+model,metric,reported,source
+linear,rmse,3.27275,P1 p22
+linear,r2,0.79015,P1 p22
+log1p,rmse,2.77406,P1 p27
+log1p,r2,0.84923,P1 p27
+log1p,reduction_pct,15.24,Derived from rounded RMSE

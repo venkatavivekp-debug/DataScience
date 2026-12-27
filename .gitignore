@@ -1,48 +1,47 @@
-# macOS
-.DS_Store
-
-# Python / Notebooks
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.ipynb_checkpoints/
-
-# Data & outputs (keep large/raw data local)
-data/
-datasets/
-*.csv
-*.tsv
-*.parquet
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env*
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
 *.zip
 *.log
+*.so
+*.dylib
+*.jar
+*.class
+*.tasty
+target/
+.bloop/
+.metals/
+.bsp/
+.scala-build/
+data/raw/
+data/prepared/
+*.pt
+*.pkl
+MODERNIZATION_PROGRESS.md
+# Retained locally pending course and redistribution review
+/scala/archive/
+/results/historical/feature_selection_*.csv
+/docs/original-license-fragment.txt
+/local-review/
+*.tmp
+*~
+# Coursework notes are maintained under docs/
+/Project1/
+/Project2/
+.cache/
 
-# VSCode / IDE
-.vscode/
-.idea/
-
-# Build / cache
-dist/
-build/
-
-# archives
-*.zip
-__MACOSX/
-~.docx
-~.docx
-~.docx
-.DS_Store
-*.zip
-__MACOSX/
-~.docx
-.DS_Store
-*.zip
-__MACOSX/
-~.docx
-
-.venv/
-.ipynb_checkpoints/
-
-# Local env & notebook cache
-.venv/
-.ipynb_checkpoints/
+# Historical group material retained only for local review
+/docs/neural-history.md
+/results/corrected/torch_arithmetic.csv
+/results/historical/neural.csv
+/results/historical/torch_means.csv
+/results/historical/torch_folds.csv
+/assets/figures/neural-generalization.png
+/assets/figures/neural-generalization.svg
